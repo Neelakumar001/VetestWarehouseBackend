@@ -1,0 +1,35 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20260609123215
+Username: NEELAKUMAR\vetes
+RunAs User: NEELAKUMAR\vetes
+Configuration Name: 
+Machine: NEELAKUMAR (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File d:\Vetest\Backend\backend\deploy_v2.ps1
+Process ID: 38964
+PSVersion: 5.1.26100.8457
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.8457
+BuildVersion: 10.0.26100.8457
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is d:\Vetest\Backend\backend\deploy_v2_log.txt
+Stopping service Stock_API...
+Ensuring Java processes are terminated...
+Attempting to delete production JAR...
+Deleted successfully.
+Copying new JAR to production directory...
+Copied successfully.
+Starting service Stock_API...
+Checking service status...
+
+Status   Name               DisplayName
+------   ----               -----------
+Running  Stock_API          Stock_API
+**********************
+Windows PowerShell transcript end
+End time: 20260609123223
+**********************

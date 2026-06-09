@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64" fill="none">
+  <defs>
+    <!-- Deep Blue to Sky Blue Gradient -->
+    <linearGradient id="deepToSky" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E4DB7" />
+      <stop offset="100%" stop-color="#4DA8FF" />
+    </linearGradient>
+    
+    <!-- Sky Blue to Teal Gradient -->
+    <linearGradient id="skyToTeal" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4DA8FF" />
+      <stop offset="100%" stop-color="#22C1C3" />
+    </linearGradient>
+    
+    <!-- Soft shadow filter for the 3D depth effect -->
+    <filter id="softShadow" x="-20%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="-1" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <!-- Clean White Background -->
+  <rect width="260" height="64" rx="12" fill="#ffffff" />
+
+  <!-- Left Icon Group (scaled from 64x64 to 48x48) -->
+  <g transform="translate(12, 8) scale(0.75)">
+    <!-- Left leg / loop of V -->
+    <path d="M 23 46 C 16 48 10 42 10 32 C 10 24 16 20 22 24 C 27 27 28 32 26 38 C 25 41 24.5 43 23 46 Z" fill="url(#deepToSky)" />
+    <!-- Right leg / checkmark of V (overlapping with shadow) -->
+    <path d="M 20 45 C 22 47 24 47 26 44 L 48 14 C 50 11 49 9 46 9 C 43 9 39 12 37 15 L 21 36 C 19 39 18 42 20 45 Z" fill="url(#skyToTeal)" filter="url(#softShadow)" />
+  </g>
+
+  <!-- SaaS Enterprise Typography -->
+  <text x="72" y="36" font-family="'Outfit', 'Inter', -apple-system, sans-serif" font-size="22" font-weight="800" fill="#4B5563">Stock Manager</text>
+  <text x="72" y="50" font-family="'Inter', -apple-system, sans-serif" font-size="9" font-weight="600" fill="#9CA3AF" letter-spacing="1.5">INVENTORY TRACKING</text>
+</svg>
